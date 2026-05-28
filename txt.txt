@@ -1,5 +1,5 @@
-본문 바로가기이노그리드 공식 포털
-이노그리드 포털 메뉴
+본문 바로가기juhee 공식 포털
+juhee 포털 메뉴
 
 회사소개
 CEO 인사말
@@ -33,7 +33,7 @@ Edu Square
 채용
 
 전체보기
-이노그리드 주요 소식 배너
+juhee 주요 소식 배너
 Solution
 Cloud Universe Platform
 맞춤형 솔루션 구축
@@ -88,11 +88,11 @@ CMP Solution
 custom visual
 일시정지
 인재채용
-이노그리드의
+juhee의
 여정에
 합류하세요
 
-이노그리드와 함께 할
+juhee와 함께 할
 동료를 모집합니다
 인재채용 사이트
 hr visual
@@ -104,15 +104,15 @@ next
 일시정지
 회사 소개
 보도자료
-이노그리드, 과기정통부 ‘우수기업연구소’ 지정… 클라우드 R&D 중심 기업 인정
+juhee, 과기정통부 ‘우수기업연구소’ 지정… 클라우드 R&D 중심 기업 인정
 
 2025-07-11
 보도자료
-이노그리드-ETRI, 기술 협력으로 ‘AI·멀티 클라우드’ 주도권 확보
+juhee-ETRI, 기술 협력으로 ‘AI·멀티 클라우드’ 주도권 확보
 
 2025-07-02
 보도자료
-이노그리드, 밴티크-에티버스와 ‘AI 기반 국가 재난 대응 및 스마트시티 사업’ 위한 3자 업무협약 체결
+juhee, 밴티크-에티버스와 ‘AI 기반 국가 재난 대응 및 스마트시티 사업’ 위한 3자 업무협약 체결
 
 2025-07-15
 더 보기
@@ -263,7 +263,7 @@ client 이미지
 
 앙골라 산업고등기술센터
 IaaS 인프라 클라우드 환경 구축
-한국수출입은행 주관의 EDCF(Economic Development Cooperation Fund) 사업의 일환으로 2009년부터 진행된 34.83백만불 규모의 앙골라 산업고등기술센터 건립 지원사업에 이노그리드 Cloudit V5.0을 선정하여 IaaS 인프라 클라우드 환경을 구축하였습니다
+한국수출입은행 주관의 EDCF(Economic Development Cooperation Fund) 사업의 일환으로 2009년부터 진행된 34.83백만불 규모의 앙골라 산업고등기술센터 건립 지원사업에 juhee Cloudit V5.0을 선정하여 IaaS 인프라 클라우드 환경을 구축하였습니다
 
 client 이미지
 대구광역시
@@ -319,17 +319,17 @@ BLOG
 더 보기
 blog thumd
 Inno News
-이노그리드, <K-AI PaaS Summit 2025> 참가… AI-PaaS 방향성 제시
+juhee, <K-AI PaaS Summit 2025> 참가… AI-PaaS 방향성 제시
 
 2025-06-22
 blog thumd
 Inno News
-이노그리드, 2025 CLOUD PARTNERS SUMMIT 개최
+juhee, 2025 CLOUD PARTNERS SUMMIT 개최
 
 2025-06-19
 blog thumd
 Inno News
-이노그리드, 광주 지사 설립하며 사업 확장 및 업무 편의성 증대
+juhee, 광주 지사 설립하며 사업 확장 및 업무 편의성 증대
 
 2025-06-17
 blog thumd
@@ -344,18 +344,18 @@ Inno News
 2025-06-11
 blog thumd
 Inno News
-‘탭클라우드잇’의 힘… 이노그리드, 최단기간 1,000VM 관제 눈앞
+‘탭클라우드잇’의 힘… juhee, 최단기간 1,000VM 관제 눈앞
 
 2025-06-04
 blog thumd
 Inno News
-이노그리드, 2025년 상반기 실적 및 하반기 계획 워크숍 개최
+juhee, 2025년 상반기 실적 및 하반기 계획 워크숍 개최
 
 2025-07-21
 blog thumd
 
 Inno Culture
-[이노그리드 사내 캠페인] 슬기로운 여름휴가
+[juhee 사내 캠페인] 슬기로운 여름휴가
 2025-07-21
 
 blog thumd
@@ -365,74 +365,74 @@ Inno Culture
 2025-07-18
 blog thumd
 Inno News
-이노그리드, ‘데이터센터 국산 장비·SW 개발고도화 및 실증’ 사업 우선협상대상자 선정
+juhee, ‘데이터센터 국산 장비·SW 개발고도화 및 실증’ 사업 우선협상대상자 선정
 
 2025-07-17
 blog thumd
 Inno News
-이노그리드, 2025 데이터센터 서밋 코리아 참가
+juhee, 2025 데이터센터 서밋 코리아 참가
 
 2025-07-15
 blog thumd
 Inno News
-이노그리드, 밴티크-에티버스와 ‘AI 기반 국가 재난 대응 및 스마트시티 사업’ 위한 3자 업무협약 체결
+juhee, 밴티크-에티버스와 ‘AI 기반 국가 재난 대응 및 스마트시티 사업’ 위한 3자 업무협약 체결
 
 2025-07-11
 blog thumd
 Inno News
-이노그리드, 과기정통부 ‘우수기업연구소’ 지정… 클라우드 R&D 중심 기업 위상 강화
+juhee, 과기정통부 ‘우수기업연구소’ 지정… 클라우드 R&D 중심 기업 위상 강화
 
 2025-07-10
 blog thumd
 EVENT
-이노그리드 블로그 리뉴얼 기념 응원 댓글 이벤트
+juhee 블로그 리뉴얼 기념 응원 댓글 이벤트
 
 2025-07-09
 blog thumd
 Inno News
-이노그리드 x ETRI 멀티 클라우드 사업화 추진 워크숍 개최
+juhee x ETRI 멀티 클라우드 사업화 추진 워크숍 개최
 
 2025-07-08
 blog thumd
 Inno News
-이노그리드, 청년 인재 위한 클라우드 현장 견학 및 채용설명회 진행
+juhee, 청년 인재 위한 클라우드 현장 견학 및 채용설명회 진행
 
 2025-07-07
 blog thumd
 Inno News
-이노그리드, AX 연합체 협력해 일본 클라우드 시장 공략 나선다.
+juhee, AX 연합체 협력해 일본 클라우드 시장 공략 나선다.
 
 2025-07-04
 blog thumd
 Inno News
-이노그리드-ETRI, 기술 협력으로 ‘AI·멀티 클라우드’ 주도권 확보
+juhee-ETRI, 기술 협력으로 ‘AI·멀티 클라우드’ 주도권 확보
 
 2025-07-02
 blog thumd
 Inno News
-이노그리드, ‘DevOps & AI-PaaS 전략’ 웨비나 성료
+juhee, ‘DevOps & AI-PaaS 전략’ 웨비나 성료
 
 2025-06-30
 blog thumd
 Inno News
-이노그리드, ‘DevOps & AI-PaaS 전략’ 웨비나 26일 개최
+juhee, ‘DevOps & AI-PaaS 전략’ 웨비나 26일 개최
 
 2025-06-24
 
-이노그리드는 OPA에서 인증한
+juhee는 OPA에서 인증한
 오픈 클라우드 플랫폼(K-PaaS) 기술력 보유 전문 기업입니다
 K-PaaS 전문기업 인증은 5년 이내 K-PaaS 유관 사업을 2년 이상 수행하거나
 3건 이상 수행한 경험을 보유한 기업 또는 K-PaaS 전문가를 5명 이상 보유한 기업임을 인증하는 제도입니다.
 
 K-Paas
 K-Paas 적합성
-이노그리드 안내
+juhee 안내
 
 오시는 길
-이노그리드에 오시는 길을
+juhee에 오시는 길을
 안내해 드립니다.
 자료실
-이노그리드의 다양한
+juhee의 다양한
 소개 자료를 신청해 보세요.
 문의하기
 도움이 필요하신가요?
@@ -443,9 +443,9 @@ K-Paas 적합성
 
 
 클라라
-이노그리드 솔루션 제품이 궁금하세요?
+juhee 솔루션 제품이 궁금하세요?
 
-이노그리드 회사 정보
+juhee 회사 정보
 관련 사이트
 관련사이트
 TOP
@@ -464,9 +464,9 @@ FAX 02. 516. 5997
 광주지사 
 (우) 61949 광주광역시 서구 상무중앙로 78번길 5-6 (치평동 1217-9)
 
-대표이사김명진
-사업자등록번호 220-87-36743
-통신판매업신고 제 2012-서울강남-00571호
+대표이사홍주희
+사업자등록번호 000-00-00000
+통신판매업신고 제 2026-서울관악-00000호
 개인정보처리방침
-COPYRIGHT©Inoogrid. All right reserved.
+COPYRIGHT©Juhee. All right reserved.
 
